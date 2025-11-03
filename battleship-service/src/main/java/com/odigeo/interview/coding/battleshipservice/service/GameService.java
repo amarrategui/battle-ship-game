@@ -106,7 +106,7 @@ public class GameService {
                         .collect(Collectors.toList()));
                 ships.add(ship);
             } catch (Exception e) {
-                throw new ShipDeploymentException(shipDeployment.getShipType(), shipDeployment.getCoordinates(), e);
+                throw new ShipDeploymentException(shipDeployment.getShipType(), shipDeployment.getCoordinates(), ShipDeploymentException.DeploymentErrorType.GENERIC, e);
             }
         }
         return ships;

@@ -109,7 +109,7 @@ public final class ShipDeploymentBuilder {
                     .collect(Collectors.toList()));
             return ship;
         } catch (Exception e) {
-            throw new ShipDeploymentException(shipDeployment.getShipType(), shipDeployment.getCoordinates(), e);
+            throw new ShipDeploymentException(shipDeployment.getShipType(), shipDeployment.getCoordinates(), ShipDeploymentException.DeploymentErrorType.GENERIC, e);
         }
     }
 
